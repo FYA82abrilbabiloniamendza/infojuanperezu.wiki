@@ -3,4 +3,4 @@
 integrantes:
 * Diana Sofia Calvo: Administradora
 * Abril Babilonia: Diseñadora
-* Samantha Tamayo: 
+* Samantha Tamayo: coordinadora
